@@ -12,7 +12,7 @@ import google.generativeai as genai
 # ===========================
 # 1) CONFIGURACIÓN DE GEMINI
 # ===========================
-API_KEY = "AIzaSyA1LGcaIdEokonGyzmYCVBif8HB6tLokAY"  # ⚠️ Solo para clase/demos
+API_KEY = "AIzaSyDInHqKH8aPNV4Na7qADo0zvTY8t2S-fl4"  # ⚠️ Solo para clase/demos
 genai.configure(api_key=API_KEY)
 print("API Key configurada correctamente.")
 
